@@ -1,0 +1,8 @@
+Project: Demo Calibration Repo
+Owner: Sample Contributor (non-PII)
+Status: draft
+
+Checklist:
+- [ ] Fix missing image alt attribute in index.html
+- [ ] Remove stray temp note before PR
+- [ ] Verify git diff on branch
